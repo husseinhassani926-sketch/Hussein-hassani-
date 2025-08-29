@@ -1,0 +1,59 @@
+Safi 👍 sasa umefungua sehemu ya kuandika file yako ya kwanza kwenye GitHub repo (Best-of-african-movies-).
+
+Hapa kuna maelezo ya kila sehemu na kitu cha kuandika:
+
+
+---
+
+1️⃣ Name your file...
+
+👉 Hapa ndio jina la file.
+Kwa website ya kawaida, andika:
+
+index.html
+
+(hii itakuwa page ya mwanzo ya website yako)
+
+
+---
+
+2️⃣ Enter file contents here
+
+👉 Hapa utaandika code ya ndani ya file.
+Kwa mfano, anza na code rahisi ya homepage yako:
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Best of African Movies</title>
+</head>
+<body>
+  <h1>Karibu Best of African Movies</h1>
+  <p>Hapa utapata filamu bora kabisa kutoka Afrika.</p>
+</body>
+</html>
+
+
+---
+
+3️⃣ Chini ya page
+
+Kuna sehemu imeandikwa:
+
+Commit changes (green button)
+
+Cancel changes
+
+
+👉 Bofya Commit changes ili kuhifadhi file kwenye repo yako.
+
+
+---
+
+✅ Baada ya kufanya hivyo, utaona index.html iko kwenye repo.
+Halafu tunaweza kuendelea kukuwekea picha, links na design nzuri zaidi.
+
+
+---
+
+Unataka nikutengenezee code tayari ya homepage ya "Best of African Movies"
